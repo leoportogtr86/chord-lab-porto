@@ -1,5 +1,7 @@
 # Chord Lab
 
+**Site no GitHub Pages:** [Abrir Chord Lab](https://leoportogtr86.github.io/chord-lab-porto/)
+
 Aplicativo web em português para gerar e ouvir progressões, travar acordes, experimentar distribuições de vozes e ritmos e exportar MIDI.
 
 ## Estrutura
